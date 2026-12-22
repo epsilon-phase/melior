@@ -11,9 +11,9 @@ melior_macro::passes!(
         mlirCreateGPUGpuLaunchSinkIndexComputationsPass,
         mlirCreateGPUGpuMapParallelLoopsPass,
         mlirCreateGPUGpuModuleToBinaryPass,
-        mlirCreateGPUGpuNVVMAttachTarget,
-        mlirCreateGPUGpuROCDLAttachTarget,
-        mlirCreateGPUGpuSPIRVAttachTarget,
-        mlirCreateGPUGpuXeVMAttachTarget,
+        mlirCreateGPUNVVMGpuNVVMAttachTarget,
+        mlirCreateGPUROCDLGpuROCDLAttachTarget,
+        mlirCreateGPUSPIRVGpuSPIRVAttachTarget,
+        mlirCreateGPUXeVMGpuXeVMAttachTarget,
     ]
 );
